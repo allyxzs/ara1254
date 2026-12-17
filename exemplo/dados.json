@@ -1,0 +1,14 @@
+{
+  "cost": 20.0,
+  "price": 34.9,
+  "units": 500,
+  "fixedCost": 4000.0,
+  "elasticity": -1.4,
+  "changesPct": [
+    -10,
+    -5,
+    0,
+    5,
+    10
+  ]
+}
